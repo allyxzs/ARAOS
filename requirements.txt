@@ -1,5 +1,4 @@
 PyQt6
 psutil
-pyautogui
-winshell
 matplotlib
+winshell; sys_platform == 'win32'
